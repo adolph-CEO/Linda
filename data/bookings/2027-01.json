@@ -1,0 +1,25 @@
+[
+  {
+    "id": "bk_1798815838642_ctldpm",
+    "serviceId": "body",
+    "addons": [],
+    "date": "2027-01-08",
+    "time": "13:00",
+    "price": 2800,
+    "customer": {
+      "name": "欣儀",
+      "phone": "0918776126",
+      "line": "",
+      "birthday": "",
+      "firstTime": false
+    },
+    "concerns": [
+      "睡眠",
+      "疲勞",
+      "肩頸"
+    ],
+    "note": "",
+    "status": "confirmed",
+    "createdAt": "2027-01-01T15:03:58.642Z"
+  }
+]
